@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galerie Simpson</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #ffcc00;
+      text-shadow: 1px 1px 2px #000;
+    }
+    #gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 6px;
+    }
+    .name {
+      margin-top: 8px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .info {
+  font-size: 0.9em;
+  color: #666;
+  margin-top: 4px;
+}
+  </style>
+</head>
+<body>
+  <h1>Galerie des personnages Simpsons</h1>
+  <div id="gallery">Chargement...</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

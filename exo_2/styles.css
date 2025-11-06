@@ -1,0 +1,22 @@
+  body {
+     font-family: Arial, sans-serif;
+     margin: 20px; 
+  }
+
+
+ .todo { 
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 5px; 
+      }
+
+
+ .termine { 
+        background-color: #d4edda; 
+     }
+
+
+ .non-termine { 
+            background-color: #f8d7da; 
+        }
